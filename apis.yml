@@ -1,0 +1,30 @@
+aid: tiny-shops-com
+name: Tiny Shops
+description: 'Tiny Shops is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/tiny-shops-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-23'
+modified: '2026-12-23'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://tiny-shops.com/en
+- type: Documentation
+  url: https://docs.tiny-shops.com/docs/developers/orders-api-and-webhooks
+x-submission-notes: 'OWNER SUBMISSION. Tiny Shops is a no-code Telegram Mini App store builder and in-chat
+  digital goods platform. We provide an Orders API & Webhooks (https://docs.tiny-shops.com/docs/developers/orders-api-and-webhooks)
+  and a hosted remote MCP server at https://mcp.tiny-shops.com/mcp (docs: https://docs.tiny-shops.com/do'
+x-submission-probe: 2026-12-23 root 200 365086 0 -> tiny-shops.com/; invented path 404; /openapi.json
+  404; /llms.txt 200
